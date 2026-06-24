@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <rect width="512" height="512" rx="128" fill="#0E131F"/>
+  <!-- Gold outer circle -->
+  <circle cx="256" cy="256" r="210" fill="none" stroke="#C59B27" stroke-width="12" opacity="0.8"/>
+  <!-- Cart symbol -->
+  <path d="M140 180h60l40 160h140l35-120H220" fill="none" stroke="#C59B27" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Cart wheels -->
+  <circle cx="250" cy="380" r="25" fill="#C59B27"/>
+  <circle cx="360" cy="380" r="25" fill="#C59B27"/>
+  <!-- Elegant letters NC -->
+  <text x="256" y="270" font-family="'Space Grotesk', 'Inter', sans-serif, system-ui" font-weight="900" font-size="75" fill="#C59B27" text-anchor="middle" letter-spacing="2">NC</text>
+</svg>

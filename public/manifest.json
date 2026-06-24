@@ -1,0 +1,28 @@
+{
+  "name": "Namma Cart Sales Center",
+  "short_name": "Namma Cart",
+  "description": "Real-time B2B sales tracker and employee executive dashboard.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0E131F",
+  "theme_color": "#0E131F",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/icon.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml"
+    }
+  ]
+}

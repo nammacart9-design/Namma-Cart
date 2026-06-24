@@ -1,0 +1,6 @@
+{
+  "name": "Namma Cart Sales Center",
+  "description": "An interactive sales tracker, employees manager, team reporter, and target scheduler supporting multiple access roles with full custom reporting and editable settings.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
